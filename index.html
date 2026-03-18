@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1a1a2e" />
+    <meta name="description" content="Simple offline mermaid diagram viewer" />
+    <title>Mermaid Viewer</title>
+  </head>
+  <body>
+    <div id="diagram"></div>
+    <div id="editor-panel">
+      <div id="editor"></div>
+      <div id="resize-handle"></div>
+    </div>
+    <button id="toggle" title="Toggle editor (Ctrl+E)">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 5h14M3 10h14M3 15h14"/>
+      </svg>
+    </button>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
